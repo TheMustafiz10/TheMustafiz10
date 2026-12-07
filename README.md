@@ -39,8 +39,7 @@
 
 I'm a **Full-Stack Developer** and **ML Researcher** passionate about building scalable applications and intelligent systems. Currently exploring the intersection of **Web3**, **Neuromorphic Computing (SNN)** , and **Cloud-Native Technologies**.
 
-- 🎓 **Education:** B.Sc. Computer Science @ BRAC University
-- 📍 **Location:** Dhaka, Bangladesh
+
 - 💡 **Philosophy:** *"Ambition is not enough to achieve greatness"*
 
 </td>
